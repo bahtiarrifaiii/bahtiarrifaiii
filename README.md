@@ -6,16 +6,22 @@
   <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&color=8C8C8C&lines=Wassupp+Friends;Leveling+Up+to+Fullstack+Dev;Web+%26+Mobile+Apps+Enthusiast;UI-UX+%26+Visual+Design%3F+No+Doubt" alt="Typing SVG" />
 </div>
 
+---
+
 <!-- ABOUT ME -->
-<div align="center">
-  <img align="right" width="250" src="./hanni-pham.gif" width="220" alt="Hanni GIF" />
-</div>
+<img align="right" width="480" height="286" src="./hanni-pham.gif" alt="Hanni GIF" />
 
 ### <i>About me</i>
 
-<p align="justify">
+<table width="50%">
+  <tr>
+    <td>
+      <p align="justify">
         Hello There! I am a Computer Science Student actively expanding my skills and knowledge in the Software Engineering field. I am passionate about learning and building creative, innovative, and functional products transforming ideas into tangible end-results with strong design taste.
       </p>
+    </td>
+  </tr>
+</table>
       
 - 🎓 Computer Science Student at **State University of Jakarta**
 - 🌱 I'm currently learning everything 
@@ -27,6 +33,8 @@
 
 <br clear="both" />
 <br />
+
+---
 
 <!-- Section Technologies -->
 <div align="center">
