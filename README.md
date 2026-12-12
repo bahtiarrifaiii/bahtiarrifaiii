@@ -79,5 +79,5 @@
 
 <!-- Streak Systems -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?uame=sernbahtiarriintfu&theme=satalt="n" abahtiarriintfu contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=satan" alt="antfu contribution activity" />
 </p>
