@@ -2,23 +2,39 @@ import re, sys, urllib.request, datetime as dt
 
 USER = sys.argv[1] if len(sys.argv) > 1 else "bahtiarrifaiii"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "heatmap.svg"
+YEAR = int(sys.argv[3]) if len(sys.argv) > 3 else dt.datetime.now(dt.timezone.utc).year
 
-html = urllib.request.urlopen(f"https://github.com/users/{USER}/contributions", timeout=20).read().decode()
-cells = re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*?data-level="(\d)"', html)
-# tooltip counts
-counts = {}
-for m in re.finditer(r'<tool-tip[^>]*>([^<]*)</tool-tip>', html):
-    t = m.group(1)
-    n = re.match(r'(\d+) contribution', t)
-    d = re.search(r'on (\w+) (\d+)', t)
-    if n and d:
-        counts[(d.group(1), int(d.group(2)))] = int(n.group(1))
+url = f"https://github.com/users/{USER}/contributions?from={YEAR}-01-01&to={YEAR}-12-31"
+req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
+
+# Parse each day cell (id, data-date, data-level) regardless of attribute order
+id_to_date = {}
 days = []
-for d, lv in cells:
-    date = dt.date.fromisoformat(d)
-    days.append((date, int(lv)))
+for m in re.finditer(r"<td\b([^>]*)>", html):
+    attrs = m.group(1)
+    d = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', attrs)
+    lv = re.search(r'data-level="(\d)"', attrs)
+    if not (d and lv):
+        continue
+    date = dt.date.fromisoformat(d.group(1))
+    days.append((date, int(lv.group(1))))
+    cid = re.search(r'id="([^"]+)"', attrs)
+    if cid:
+        id_to_date[cid.group(1)] = date
+
 days.sort()
-total = sum(counts.get((d.strftime("%B"), d.day), 0) for d, _ in days)
+
+# Map exact contribution counts by tool-tip `for` attribute (avoids month/day collisions)
+counts = {}
+for m in re.finditer(r'<tool-tip\b([^>]*)>([^<]*)</tool-tip>', html):
+    attrs, text = m.group(1), m.group(2).strip()
+    cid = re.search(r'for="([^"]+)"', attrs)
+    n = re.match(r"(\d+) contribution", text)
+    if cid and n and cid.group(1) in id_to_date:
+        counts[id_to_date[cid.group(1)]] = int(n.group(1))
+
+total = sum(counts.get(d, 0) for d, _ in days)
 active = sum(1 for _, lv in days if lv > 0)
 
 # longest streak
@@ -91,7 +107,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 </defs>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="url(#bg)" stroke="url(#bd)"/>
 <text x="{left}" y="40" class="t">CONTRIBUTION ACTIVITY</text>
-<text x="{left}" y="60" class="s">@{USER} · last 12 months</text>
+<text x="{left}" y="60" class="s">@{USER} · {YEAR}</text>
 <text x="{W-34}" y="40" class="k" text-anchor="end">{total} contributions</text>
 <text x="{W-34}" y="60" class="s" text-anchor="end">{active} active days · best streak {best} days</text>
 {"".join(months)}
@@ -99,5 +115,8 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 {"".join(rects)}
 {legend}
 </svg>'''
-open(OUT, "w").write(svg)
-print(USER, "total", total, "active", active, "streak", best, "size", W, H, len(svg))
+
+with open(OUT, "w", encoding="utf-8") as f:
+    f.write(svg)
+
+print(USER, YEAR, "total", total, "active", active, "streak", best, "size", W, H, len(svg))
