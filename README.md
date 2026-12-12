@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&color=8C8C8C&lines=Wassupp+Friends;Leveling+Up+to+Fullstack+Dev;Web+&+Mobile+Apps+Enthusiast;UI-UX+&+Visual+Design%3F+No+Doubt" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&color=8C8C8C&lines=Wassupp+Friends;Leveling+Up+to+Fullstack+Dev;Web+%26+Mobile+Apps+Enthusiast;UI-UX+%26+Visual+Design%3F+No+Doubt" alt="Typing SVG" />
 </div>
 
 ---
@@ -20,7 +20,7 @@
 - 🌱 I'm currently learning everything
 - 💻 Develop to be a Full-Stack Web Developer
 - 💼 Open for Software Engineer Internship and Freelance opportunities
-- 🌍 Wanna see what I've built? 👉 **[Check out my portfolio](https://raflyrzp.vercel.app/)**
+- 🌍 Wanna see what I've built? 👉 **[Coming Soon Portfolio](-)**
 - 🎨 When I’m not debugging, I’m usually doing visual design, editing videos/clips, or chilling with good music
 - 📫 Reach me at **bahtiarrifaii06@gmail.com**
 
@@ -45,7 +45,7 @@
   <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Dart-161B22?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />&nbsp;&nbsp;  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=c&logoColor=00599C" alt="C" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/C++-161B22?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />&nbsp;&nbsp;  <img src="https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=00599C" alt="C" />&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
 
 <br><br>
@@ -76,3 +76,8 @@
 </div>
 
 ---
+
+<!-- Streak Systems -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?uame=sernbahtiarriintfu&theme=satalt="n" abahtiarriintfu contribution activity" />
+</p>
