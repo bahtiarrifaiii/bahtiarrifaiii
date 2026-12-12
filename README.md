@@ -78,6 +78,16 @@
 ---
 
 <!-- Streak Systems -->
+
+### <i>GitHub Analytics</i>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=bahtiarrifaiii&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="170" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahtiarrifaiii&theme=github_dark" height="170" alt="GitHub Stats" />
+</div>
+
+<br><br>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=bahtiarrifaiii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F11247099%3Fu%3D5c092d3773a443e480a294f2b67aa39395982f46%26v%3D4" alt="bahtiarrifaiii contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=bahtiarrifaiii&theme=github_dark" alt="bahtiarrifaiii contribution activity" />
 </p>
