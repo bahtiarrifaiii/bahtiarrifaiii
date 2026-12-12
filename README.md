@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=180&section=header&text=Bahtiar%20Rifai&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20UI-UX%20and%20Designer%20Graphic%20%E2%80%A2%20Football%20Analytics&descSize=15&descAlignY=58&descColor=BFBFBF" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=140&section=header" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=1000&color=FFFFFF&width=320&center=true&lines=SUP+FRIENDS;I'M+BAHTIAR+RIFAI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=1000&color=8C8C8C&width=600&height=60&center=true&vCenter=true&lines=WASSUPPP+FRIENDS;I'M+BAHTIAR+RIFAI;FULLSTACK+DEVELOPER;UI-UX+AND+VISUAL+DESIGN" alt="Typing SVG" />
   </a>
 </div>
 <!--  -->
