@@ -1,37 +1,33 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=140&section=header" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=180&section=header&text=BAHTIAR%20RIFAI&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=32" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=1000&color=8C8C8C&width=600&height=60&center=true&vCenter=true&lines=WASSUPPP+FRIENDS;I'M+BAHTIAR+RIFAI;FULLSTACK+DEVELOPER;UI-UX+AND+VISUAL+DESIGN" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=35&center=true&vCenter=true&width=700&height=70&duration=4000&color=8C8C8C&lines=Wassupp+Friends;Leveling+Up+to+Fullstack+Dev;Web+%26+Mobile+Apps+Enthusiast;UI-UX+%26+Visual+Design%3F+No+Doubt" alt="Typing SVG" />
 </div>
-<!--  -->
-<table border="0">
-  <tr>
-    <td align="center" colspan="2">
-      <h3>
-        <img src="https://img.icons8.com/?size=100&id=feCiexR5BQBi&format=png&color=FFFFFF" width="28" valign="middle"/> &nbsp; <i>About me</i>
-      </h3>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="65%">
-      <p align="justify">
+
+<!-- ABOUT ME -->
+<div align="center">
+  <img align="right" width="250" src="./hanni-pham.gif" width="220" alt="Hanni GIF" />
+</div>
+
+### <i>About me</i>
+
+<p align="justify">
         Hello There! I am a Computer Science Student actively expanding my skills and knowledge in the Software Engineering field. I am passionate about learning and building creative, innovative, and functional products transforming ideas into tangible end-results with strong design taste.
       </p>
-      <ul>
-        <li>🌱 Currently learning TypeScript and React.</li>
-        <li>💼 Open for Software Engineer Internship and Freelance opportunities.</li>
-        <li>🎨 When I’m not debugging, I’m usually doing visual design, editing videos/clips, or chilling with good music.</li>
-      </ul>
-    </td>
-    <td align="center" valign="middle" width="35%">
-      <img src="./hanni-pham.gif" width="220" alt="Hanni GIF" />
-    </td>
-  </tr>
-</table>
+      
+- 🎓 Computer Science Student at **State University of Jakarta**
+- 🌱 I'm currently learning everything 
+- 💻 Develop to be a Full-Stack Web Developer
+- 💼 Open for Software Engineer Internship and Freelance opportunities
+- 🌍 Wanna see what I've built? 👉 **[Check out my portfolio](https://raflyrzp.vercel.app/)**
+- 🎨 When I’m not debugging, I’m usually doing visual design, editing videos/clips, or chilling with good music
+- 📫 Reach me at **bahtiarrifaii06@gmail.com**
+
+<br clear="both" />
+<br />
+
 <!-- Section Technologies -->
 <div align="center">
   <h3 style="border-bottom: 1px solid #30363d; padding-bottom: 10px; margin-top: 40px; margin-bottom: 25px;">
