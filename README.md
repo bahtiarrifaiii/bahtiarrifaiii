@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=180&section=header&text=BAHTIAR%20RIFAI&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=32&font=Righteous" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=180&section=header&text=Bahtiar%20Rifai&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=32&font=Righteous" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
@@ -81,6 +81,8 @@
 
 ### <i>GitHub Analytics</i>
 
+<br>
+
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=bahtiarrifaiii&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="170" alt="GitHub Streak" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bahtiarrifaiii&theme=github_dark" height="170" alt="GitHub Stats" />
@@ -88,6 +90,12 @@
 
 <br><br>
 
+<!-- Heatmap -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=bahtiarrifaiii&theme=github_dark" alt="bahtiarrifaiii contribution activity" />
+  <img src="./heatmap.svg" alt="Contribution activity" width="100%" />
 </p>
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2B2B2B,100:8C8C8C&height=100&section=footer" width="100%" alt="Footer Banner" />
+</div>
